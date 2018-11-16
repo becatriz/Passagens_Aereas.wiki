@@ -1,5 +1,5 @@
 
-# 1.1 Requisitos funcionais
+#  Requisitos funcionais
 Controle e nível de acesso:
 
 RF-1: O sistema deve exigir login.
@@ -49,7 +49,7 @@ RF-19: O sistema deve  gerar relatórios dos perfis dos passageiros, bem como sa
 
 RF-20: O sistema deve permitir a impressão de um relatório de voos, mostrando todos os voos em determinado dia/mes/ano, com os seguintes atributos: número de passageiros, origem, destino e horário da viagem. 
 
-# 1.2 Requisitos não-funcionais
+# 2 Requisitos não-funcionais
 Desempenho:
 
 RNF-1:  O sistema deve permitir múltiplos acessos simultâneos.
@@ -77,6 +77,6 @@ Portabilidade:
 RNF-8 O sistema deve interagir com o computador central da companhia aérea.
  
 
-# 2 Restrições
+# 3 Restrições
 O sistema será desenvolvido em Java EE para aplicações Web. Para isso utilizará como servidor o GlassFish , já que o mesmo é específico para desenvolvimento Java.Por se tratar de uma aplicação Web o sistema deverá funcionar em todos os navegadores e ser igualmente responsivo.
 
